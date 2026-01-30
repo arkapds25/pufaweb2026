@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.*
+
+# Go
+backend/bin/
+backend/tmp/
+backend/vendor/
+*.exe
+*.test
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+
+# Docker
+*.log
+docker-data/
+postgres_data/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
